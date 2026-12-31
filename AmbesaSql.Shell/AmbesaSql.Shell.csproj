@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net11.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<AssemblyName>AmbesaSql.Shell</AssemblyName>
+		<RootNamespace>AmbesaSql.Shell</RootNamespace>
+		<Version>1.0.0</Version>
+		<IsPackable>false</IsPackable>
+		<InvariantGlobalization>true</InvariantGlobalization>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="AmbesaSql.Client" Version="1.0.0" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+		<Using Include="AmbesaSql.Client" />
+		<Using Include="AmbesaSql.Entities.Exceptions" />
+		<Using Include="AmbesaSql.Entities.Interfaces.SQL" />
+		<Using Include="AmbesaSql.Entities.Sql" />
+		<Using Include="AmbesaSql.Shell.CommandLine" />
+		<Using Include="AmbesaSql.Shell.Connections" />
+		<Using Include="AmbesaSql.Shell.Hosting" />
+		<Using Include="AmbesaSql.Shell.Scripts" />
+	</ItemGroup>
+
+</Project>

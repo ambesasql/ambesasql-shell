@@ -1,0 +1,55 @@
+This is a courtesy translation. The text that applies is the Spanish one, in EULA.txt.
+
+END USER LICENSE AGREEMENT (EULA) FOR THE FREE COMPONENTS OF AMBESASQL
+
+Last updated: December 31, 2026
+
+BY INSTALLING OR USING THE COMPONENT, YOU ACCEPT THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE IT.
+
+1. DEFINITIONS
+   - "Component": the compiled package or program that contains this file, provided by the Rights Holder.
+   - "Rights Holder": Sergi Ortiz Gómez (DrUalcman).
+   - "You": the natural or legal person who installs, uses or distributes the Component.
+   - "Application": a program or library of yours that uses the Component and adds a function of its own.
+
+2. WHAT YOU MAY DO
+   The Rights Holder grants you, free of charge, a non-exclusive, worldwide license, also for commercial purposes, to:
+   - install and use the Component on any number of computers;
+   - distribute the Component, unmodified, as part of your Application;
+   - publish a library of your own that depends on the Component;
+   - write and distribute your own implementation of the interfaces that the Component defines. That implementation is yours.
+   The data and the code that you write, query or convert with the Component are yours.
+
+3. WHAT YOU MAY NOT DO
+   Except with the written authorization of the Rights Holder, or to the extent expressly permitted by law, you may not:
+   - sell or distribute the Component separately, outside an Application;
+   - modify, decompile or reverse engineer it;
+   - remove or hide its copyright or trademark notices;
+   - use it to circumvent the activation or the limits of the editions of AmbesaSQL.
+
+4. WHAT THIS AGREEMENT DOES NOT INCLUDE
+   The Component needs no paid license and no activation. The AmbesaSQL engine and AmbesaSQL Server are different programs and are governed by their own EULA, available at https://ambesasql.com/eula. This agreement gives no right over them.
+   The source code of the Component, where it is public, is governed by the license of its repository, and not by this agreement.
+
+5. YOUR APPLICATION
+   You are solely responsible for your Application to those who use it. Whoever receives it may use the Component inside it, under the terms of this agreement.
+
+6. OWNERSHIP AND TRADEMARK
+   The Component is the property of the Rights Holder. AmbesaSQL is a registered trademark: you may name it to say that your Application uses AmbesaSQL or is compatible with AmbesaSQL, without implying that it is an official product or that it has our approval.
+
+7. DURATION
+   This agreement has no end date for the version of the Component that contains it. It ends if you breach it; you must then stop using and distributing the Component. The copies already delivered to the users of your Application remain valid.
+
+8. NO WARRANTIES
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COMPONENT IS PROVIDED FREE OF CHARGE AND "AS IS", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED. NOTHING IN THIS AGREEMENT LIMITS THE RIGHTS THAT THE LAW GRANTS TO CONSUMERS.
+
+9. LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE RIGHTS HOLDER IS NOT LIABLE FOR DAMAGES, LOSS OF DATA OR LOSS OF PROFITS ARISING FROM THE USE OF OR THE INABILITY TO USE THE COMPONENT. THIS LIMITATION DOES NOT APPLY IN THE CASE OF WILLFUL MISCONDUCT OR GROSS NEGLIGENCE.
+
+10. GOVERNING LAW
+   This agreement is governed by the laws of Spain. Disputes are submitted to the courts of Spain, without prejudice to the jurisdiction that the law recognizes for consumers. If there is a translation, the Spanish text applies.
+
+11. CONTACT
+   info@ambesasql.com
+
+END OF THE AGREEMENT
